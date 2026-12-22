@@ -2,11 +2,6 @@
 
 # 👋 HELLO WORLD
 
-**WELCOME TO MY PROFILE**
-
-[![Email](https://img.shields.io/badge/Email-aminmootab@gmail.com-purple?style=flat&logo=gmail&logoColor=white)](mailto:aminmootab@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-AminMootab-purple?style=flat&logo=github&logoColor=white)](https://github.com/AminMootab)
-
 </div>
 
 ---
