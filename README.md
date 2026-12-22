@@ -1,21 +1,43 @@
-# 👋 Hey, I'm Amin Mootab
+<div align="center">
 
-💻 **Front-End Developer** — turning ideas into clean, fast interfaces.
+# 👋 HELLO WORLD
 
----
+**WELCOME TO MY PROFILE**
 
-## 🛠️ My Stack
+[![Email](https://img.shields.io/badge/Email-aminmootab@gmail.com-purple?style=flat&logo=gmail&logoColor=white)](mailto:aminmootab@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-AminMootab-purple?style=flat&logo=github&logoColor=white)](https://github.com/AminMootab)
 
-🌐 **HTML** · 🎨 **CSS** · ⚡ **JavaScript**
-
----
-
-## 🚀 What I'm About
-
-✨ Building pixel-perfect, responsive experiences  
-🧠 Always learning, always improving  
-🔥 Clean code, smooth animations, happy users  
+</div>
 
 ---
 
-> 💡 *"First, solve the problem. Then, write the code."*
+## 🧑‍💻 I'm Amin!
+
+*Front-End Developer*
+
+I build clean and responsive web interfaces using **HTML, CSS, and JavaScript**.
+
+- 🌱 Currently improving my front-end skills every day
+- 💻 Focused on clean, modern web design
+- 🤝 Open to collaboration and new projects
+- 📫 Reach me at **aminmootab@gmail.com**
+
+---
+
+<div align="center">
+
+### 🛠️ Tech Stack
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+</div>
+
+---
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=AminMootab&color=purple&style=flat-square)
+
+</div>
