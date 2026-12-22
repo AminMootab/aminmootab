@@ -7,6 +7,7 @@
 ---
 
 ## 🧑‍💻 I'm Amin!
+<br>
 
 *Front-End Developer*
 
